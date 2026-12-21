@@ -1,0 +1,50 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pet-identification"
+version = "0.1.0"
+description = "Dog and cat identification using embeddings"
+requires-python = ">=3.12"
+
+dependencies = [
+    # AI models and embeddings
+    "huggingface-hub", # Downloads the AI models from the repositories in hugging face.
+    "numpy", # Manipulates vectors, embeddings and AI-DataScience things.
+
+    # Image processing
+    "pillow", # Manipulates images. It's useful to crop images, change their format, etc.
+
+    # API
+    "fastapi", # Exposes the API endpoints
+    "uvicorn[standard]", # Sets up and runs a server to expose the API endpoints
+    "python-multipart" # Allows the API to receive uploaded files and form data
+]
+
+[project.optional-dependencies]
+# CPU inference. Use this if you don't have a compatible NVIDIA GPU or you're not sure
+cpu = [
+    "onnxruntime",
+]
+
+# GPU inference. Use this if you have a compatible NVIDIA GPU.
+# Likely much faster than CPU inference. Includes the necessary CUDA and cuDNN dependencies.
+# Install either 'cpu' or 'gpu', never both.
+gpu = [
+    "onnxruntime-gpu[cuda,cudnn]",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = [
+    "crop_image",
+    "download_models",
+    "globals",
+    "load_models",
+    "pet_comparison",
+    "pet_recognition",
+    "pet_type",
+    "rfdetr",
+]

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi perfil | Mascotas Perdidas</title>
+  <link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- site-header -->
+
+  <main>
+    <!-- ============ ENCABEZADO ============ -->
+    <section class="page-header profile-heading">
+      <div class="container">
+        <h1>Mi perfil</h1>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container perfil-layout">
+
+        <!-- Tarjeta del usuario -->
+        <aside class="panel perfil-card">
+          <span class="avatar avatar-lg" id="perfil-avatar"></span>
+          <div class="perfil-identidad">
+            <h2 id="perfil-nombre"></h2>
+            <p class="perfil-email" id="perfil-email"></p>
+            <span class="badge badge-rol" id="perfil-rol"></span>
+          </div>
+
+          <div class="perfil-card-actions">
+            <a href="publicar.html" class="btn btn-block">+ Nueva publicación</a>
+            <button type="button" class="btn btn-outline btn-block" id="btn-logout">Cerrar sesión</button>
+          </div>
+        </aside>
+
+        <div class="perfil-main">
+          <!-- Mis publicaciones -->
+          <section class="panel" id="mis-publicaciones">
+            <p class="empty-message" role="status">Cargando…</p>
+          </section>
+
+          <section class="panel" id="borradores" hidden>
+            <h2 class="panel-title">Guardados en este dispositivo</h2>
+            <p>Completá los datos de estos avisos para publicarlos con sus fotos.</p>
+            <ul></ul>
+          </section>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- site-footer-compact -->
+</body>
+</html>
+

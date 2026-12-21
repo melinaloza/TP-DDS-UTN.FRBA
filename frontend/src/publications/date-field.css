@@ -1,0 +1,13 @@
+.publication-date {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  text-align: left;
+  cursor: pointer;
+}
+.publication-date::after { content: "▾"; }
+
+.time-choice { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-block: 1rem; }
+.time-choice + .btn { margin-inline-end: .5rem; }
+

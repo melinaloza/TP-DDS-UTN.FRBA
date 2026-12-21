@@ -1,0 +1,177 @@
+/* =========================================================
+   11. PERFIL
+   ========================================================= */
+.perfil-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.perfil-card {
+  position: sticky;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.perfil-card h2 {
+  margin-top: 1.1rem;
+  font-size: 1.3rem;
+  word-break: break-word;
+}
+
+.perfil-email {
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+  word-break: break-all;
+  margin-bottom: 0.6rem;
+}
+
+.badge-rol {
+  background-color: var(--color-mint);
+  color: var(--color-teal);
+}
+
+.perfil-card-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-mint);
+}
+
+.perfil-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.pets-grid-sm {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr));
+  margin-top: 0;
+}
+
+.pets-grid-sm .pet-photo {
+  height: 150px;
+}
+
+.pets-grid-sm .pet-card, .pets-grid-sm .pet-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.pets-grid-sm .pet-info { flex: 1; padding-inline: 1rem; }
+.pets-grid-sm .pet-byline + .pet-fecha { margin-top: auto; padding-top: .75rem; }
+.publication-action {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  min-height: 44px;
+  margin-top: .6rem;
+  padding-inline: .5rem;
+  text-align: center;
+}
+
+.profile-heading { padding-block: 1.25rem; }
+.perfil-identidad { min-width: 0; }
+.profile-confirm { overflow-wrap: anywhere; }
+.profile-confirm h2 { margin-bottom: .65rem; font-size: 1.25rem; }
+.profile-confirm .dialog-actions { flex-wrap: wrap; }
+.close-publication .choice-group { margin-bottom: 1.5rem; }
+.close-publication .choice-group legend { margin-bottom: .6rem; font-weight: 600; }
+.close-publication .publication-choices label { flex: 1 1 10.5rem; font-size: .95rem; }
+.close-publication .btn { flex-grow: 1; }
+@media (max-width: 420px) {
+  .profile-confirm { padding: 1.25rem; }
+  .profile-confirm .btn { width: 100%; }
+}
+.publication-action[aria-disabled="true"] { opacity: .7; cursor: wait; }
+.profile-notice { margin-block: .6rem; color: var(--color-teal-dark); }
+
+@media (max-width: 860px) {
+  .perfil-layout .perfil-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: .75rem;
+    text-align: start;
+    padding: 1rem;
+  }
+  .perfil-card .avatar { width: 2.75rem; height: 2.75rem; font-size: 1.1rem; }
+  .perfil-card h2, .perfil-email { margin: 0; }
+  .perfil-card-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin: 0;
+    padding-top: .75rem;
+  }
+  .perfil-card-actions .btn { width: auto; flex: 1 1 auto; padding-inline: .7rem; }
+}
+
+.edit-publication {
+  max-width: 42rem;
+  max-height: calc(100dvh - 2rem);
+  padding: clamp(1rem, 4vw, 1.75rem);
+  overscroll-behavior: contain;
+}
+.edit-publication h2 { margin-bottom: 1rem; }
+.edit-publication .form-row { align-items: end; }
+.edit-publication .choice-group legend { font-size: .92rem; font-weight: 600; }
+.edit-publication .publication-choices label { font-size: .9rem; }
+.edit-publication .photo-uploader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: start;
+  gap: .65rem;
+  padding: .75rem;
+}
+.edit-photo { min-width: 0; width: 100%; display: flex; gap: .5rem; align-items: center; justify-content: space-between; }
+.edit-photo span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .9rem; }
+.edit-photo .btn { flex-shrink: 0; }
+.edit-publication [role="alert"] {
+  color: var(--color-danger);
+  font-size: .9rem;
+  margin-bottom: .75rem;
+}
+.edit-footer {
+  margin-top: 1rem;
+  border-top: 1px solid var(--color-mint);
+  padding-top: 1rem;
+  background: var(--color-white);
+}
+@media (min-height: 36rem) {
+  .edit-publication[open], .edit-publication form {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .edit-fields {
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: .3rem;
+    margin: -.3rem;
+  }
+}
+@media (max-width: 36rem) {
+  .edit-publication .form-row { grid-template-columns: 1fr; }
+  .edit-publication .publication-choices label { width: 100%; }
+}
+@media (max-width: 420px) {
+  .edit-publication .form-section { gap: .75rem; }
+  .edit-publication .dialog-actions .btn {
+    flex: 1 0 auto;
+    width: auto;
+    min-height: 44px;
+    padding-inline: .55rem;
+    font-size: .875rem;
+  }
+  .edit-publication .btn-sm { width: auto; min-height: 44px; }
+}
+

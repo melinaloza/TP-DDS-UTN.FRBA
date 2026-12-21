@@ -1,0 +1,22 @@
+# Ejecutar make setup o copiar a config/application-local.properties.
+# El archivo de destino esta ignorado por Git.
+# Usar únicamente credenciales de desarrollo local.
+# Si se usa el administrador local en vez de mascotas_app, cambiar el usuario.
+spring.datasource.url=jdbc:postgresql://localhost:5432/mascotas_perdidas
+spring.datasource.username=mascotas_app
+spring.datasource.password=CAMBIAR_POR_TU_PASSWORD_LOCAL
+
+# Por defecto, los correos quedan en el servidor SMTP de prueba de localhost:1025.
+# Para enviarlos a casillas reales, descomentá estas dos líneas en la copia local.
+# Definí SPRING_MAIL_PASSWORD con la contraseña de aplicación de Gmail
+# en el entorno donde ejecutás make start y reiniciá el backend.
+# spring.config.import=classpath:mail/gmail.properties
+# spring.mail.username=tu-casilla@gmail.com
+
+# Ajustá esta dirección si Vite usa otro puerto.
+# app.confirmation.page=http://localhost:5173/confirmar.html
+
+# Comparación visual. En pet-identification, con los modelos descargados y la venv activa,
+# ejecutar uvicorn Controller.api:app --app-dir src. Para otro destino definir PYTHON_API_BASE_URL.
+# python.api.base-url=http://127.0.0.1:8000
+

@@ -1,0 +1,16 @@
+target/
+.m2/
+.idea/
+.bloop/
+.metals/
+/.vscode/settings.json
+*.iml
+.classpath
+.project
+.settings/
+.env
+.env.*
+!.env.example
+config/application-local.properties
+*.log
+logs/

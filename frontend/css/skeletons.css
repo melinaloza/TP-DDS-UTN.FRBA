@@ -1,0 +1,64 @@
+/* Los marcadores de carga conservan las proporciones de la vista que reemplazan. */
+.skeleton {
+  background-color: #d6e9e4;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .skeleton {
+    animation: skeleton-pulse 1.6s ease-in-out infinite alternate;
+  }
+
+  @keyframes skeleton-pulse {
+    to { background-color: #e9f3ef; }
+  }
+}
+
+.skeleton-card:hover {
+  transform: none;
+  box-shadow: var(--shadow);
+}
+
+.skeleton-lines {
+  display: grid;
+  gap: .65rem;
+}
+
+.skeleton-lines span {
+  height: .8rem;
+  border-radius: var(--radius-pill);
+}
+
+.skeleton-lines .skeleton-heading {
+  height: 1.2rem;
+  width: 58%;
+}
+
+.skeleton-short {
+  width: 75%;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+
+.results-count-placeholder {
+  display: inline-block;
+  width: 8rem;
+  height: .75em;
+  border-radius: var(--radius-pill);
+}
+
+.initial-filters.skeleton-lines { gap: .75rem; }
+.initial-filters .skeleton-heading { width: min(10rem, 50%); }
+.initial-filters .initial-search { height: 44px; border-radius: .55rem; }
+@media (max-width: 420px) {
+  .initial-filters .initial-search { margin-bottom: calc(44px + .65rem); }
+}
+.initial-filters .skeleton-short { width: 6rem; margin-block: .5rem; }
