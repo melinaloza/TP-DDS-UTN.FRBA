@@ -1,8 +1,13 @@
 # 🐾 Mascotas Perdidas
 
-Trabajo práctico de la materia **Diseño de Sistemas (UTN FRBA)**, realizado en el primer cuatrimestre de 2026.
+Trabajo práctico de la materia **Diseño de Sistemas - UTN FRBA**, realizado en el 2026.
 
 Es una aplicación web para ayudar a reunir perros y gatos perdidos con sus familias. Funciona como una red social: quien perdió una mascota o encontró una puede publicar un aviso con fotos y ubicación, buscar avisos por zona en una lista o en un mapa, y comentar. Un servicio de IA identifica mascotas parecidas entre las publicaciones.
+
+<img width="1299" height="916" alt="image" src="https://github.com/user-attachments/assets/073f28f4-8276-4b6b-a7ee-850b9e1b6823" />
+<img width="1218" height="930" alt="image" src="https://github.com/user-attachments/assets/18571c0a-d4ca-4681-a141-344922936009" />
+<img width="1128" height="924" alt="image" src="https://github.com/user-attachments/assets/936ed194-4d5f-43a0-a43f-6c71114c5fd5" />
+
 
 ## Funcionalidades
 
@@ -20,6 +25,19 @@ Es una aplicación web para ayudar a reunir perros y gatos perdidos con sus fami
 | **Frontend** | React 19, Vite, React Router, Leaflet, Google Maps |
 | **Backend** | Java 17, Spring Boot 3.5, Spring Data JPA, PostgreSQL 17, Flyway, Docker |
 | **IA** | Python 3.12, FastAPI, ONNX Runtime: detecta al perro o gato en la foto (RF-DETR) y compara *embeddings* para encontrar coincidencias |
+
+## Integrantes
+
+<table align="center">
+  <tr>
+    <td align="center" width="150"><h1>🧑‍💻</h1><b>Melina<br>Loza Flores</b></td>
+    <td align="center" width="150"><h1>🧑‍💻</h1><b>Santiago<br>Dopazo</b></td>
+    <td align="center" width="150"><h1>🧑‍💻</h1><b>Julián<br>Fajardo</b></td>
+    <td align="center" width="150"><h1>🧑‍💻</h1><b>Gastón<br>Ramírez</b></td>
+    <td align="center" width="150"><h1>🧑‍💻</h1><b>Aylén<br>Chalco</b></td>
+  </tr>
+</table>
+
 
 ## Estructura del repositorio
 
