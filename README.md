@@ -7,6 +7,8 @@ Es una aplicación web para ayudar a reunir perros y gatos perdidos con sus fami
 <img width="1299" height="916" alt="image" src="https://github.com/user-attachments/assets/073f28f4-8276-4b6b-a7ee-850b9e1b6823" />
 <img width="1218" height="930" alt="image" src="https://github.com/user-attachments/assets/18571c0a-d4ca-4681-a141-344922936009" />
 <img width="1128" height="924" alt="image" src="https://github.com/user-attachments/assets/936ed194-4d5f-43a0-a43f-6c71114c5fd5" />
+<img width="1403" height="892" alt="image" src="https://github.com/user-attachments/assets/754e4bfa-e648-48b2-9b83-81f342ab27e7" />
+
 
 
 ## Funcionalidades
